@@ -20,7 +20,7 @@ edition = "2018"
 build="build.rs"
 
 [dependencies]
-bytes = "1.0.1"
+bytes = "1.11.1"
 num-bigint = "0.4.3"
 num-derive = "0.3.3"
 num-integer = "0.1.45"
